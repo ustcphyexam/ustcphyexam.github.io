@@ -23,7 +23,7 @@ layout: single  # 单栏布局
 |2024秋| [袁业飞第一次 (A)](../USTC/24FaTMAMidYYF1.pdf)、[潘海俊 (A)](../USTC/24FaTMAMidPHJ.pdf) | [潘海俊 (A)](../USTC/24FaTMAFinalPHJ.pdf) |
 |2025秋| [朱界杰 (A)](../USTC/25FaTMAMidZJJ.pdf) | [朱界杰 (A)](../USTC/25FaTMAFinalZJJ.pdf)、[袁业飞 (A)](../USTC/25FaTMAFinalYYF.pdf)、[冯畅 （A）](../USTC/25FaTMAFinalFC.pdf) |
 |2026春| [朱界杰 (A)](../USTC/26SpTMAMidZJJ.pdf) | [朱界杰 (A)](../USTC/26SpTMAFinalZJJ.pdf)|
-|2026秋| [杨睿智 (A)](../USTC/26FaTMAMidYRZ.pdf) | |
+|2026秋| [杨睿智 (A) 第一次](../USTC/26FaTMAMid1YRZ.pdf)、[杨睿智 (A) 第二次](../USTC/26FaTMAMid2YRZ.pdf) | |
 
 ## 电动力学
 
@@ -57,7 +57,7 @@ layout: single  # 单栏布局
 |2023秋| 暂无 | [石名俊 (A)](../USTC/23FaQMAFinalSMJ.pdf)、[杨焕雄 (A)](../USTC/23FaQMAFinalYHX.pdf) |
 |2024秋| [石名俊 (A)](../USTC/24FaQMAMidSMJ.pdf)、[杨焕雄 (A)](../USTC/24FaQMAMidYHX.pdf) | [石名俊 (A)](../USTC/24FaQMAFinalSMJ.pdf)、[杨焕雄 (A)](../USTC/24FaQMAFinalYHX.pdf) |
 |2025秋| [易为 (B)](../USTC/25FaQMBMidYW.pdf) | [石名俊 (A)](../USTC/25FaQMAFinalSMJ.pdf)、 [郑炜,姚星灿 (A)](../USTC/25FaQMAFinalYXC.pdf)、 [易为 (B)](../USTC/25FaQMBFinalYW.pdf) |
-|2026秋| [易为 (B)](../USTC/26FaQMBMidYW.pdf) | 暂无 |
+|2026秋| [易为 (B)](../USTC/26FaQMBMidYW.pdf)、[石名俊 (A)](../USTC/26FaQMAMidSMJ.pdf) | 暂无 |
 
 
 ## 热力学与统计物理

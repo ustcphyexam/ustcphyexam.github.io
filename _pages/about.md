@@ -11,9 +11,10 @@ redirect_from:
 
 更新内容：
 
-- [2026秋量子场论期中考试（高道能）](../USTC/26FaQFT1MidGDN.pdf)
-- [2026秋力学 A 期中考试（刘斌 等）](../USTC/26FaMechAMid.pdf)
-- [2026秋光学 A 期中考试（王沛）](../USTC/26FaOpticsAMidWP.pdf)
+- [2026秋理论力学 A 第二次期中考试（杨睿智）](../USTC/26FaTMAMid2YRZ.pdf)
+- [2026秋量子力学 A 期中考试（石名俊）](../USTC/26FaQMAMidSMJ.pdf)
+- 重命名 [2026秋理论力学 A 第一次期中考试（杨睿智）](../USTC/26FaTMAMid1YRZ.pdf)
+- 重命名 [2026 秋王沛期中考试 (A)](../USTC/26FaOpticsAMidWP.pdf)
 
 完整更新日志[点击查看](/log/).
 
@@ -72,9 +73,9 @@ USTC-coursedata: [贡献者名单](https://ustcguide.gitbook.io/coursedata/start
 
 2024: 黎奉熙、陈联宇、吴竞翔、韩佳平、于世霆、LiClO$_4$、哈吉狗
 
-2025: 肖祖扬、李清臣、易林轩、李林泽、刘锟、邓心宇、汤少帅、邬子钺、吴天涵、胡光耀、王宇浩、林烟、蒋乐洋、马宏锟、贾淏麟、何杰凯
+2025: 肖祖扬、李清臣、易林轩、李林泽、刘锟、邓心宇、汤少帅、邬子钺、吴天涵、胡光耀、王宇浩、林烟、蒋乐洋、马宏锟、贾淏麟、何杰凯、王赢焓
 
-2026: 邓栩韬
+2026: 邓栩韬、Dleif
 
 *贡献名单并不完整，如果您对历年真题做出贡献欢迎联系[邮箱](mailto:ustcphyexam@163.com)，我们十分乐意将您加入贡献者名单.*
 

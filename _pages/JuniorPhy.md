@@ -71,7 +71,7 @@ layout: single  # 单栏布局
 |2025秋| [2025秋 (A)](../USTC/25FaOpticsAfinal.pdf) |
 
 [2026 春期中考试 (A)](../USTC/26SpOpticsAMid.pdf)
-[2026 秋王沛期中考试 (A)](../USTC/26FaOpticsAMid.pdf)
+[2026 秋王沛期中考试 (A)](../USTC/26FaOpticsAMidWP.pdf)
 
 [光学上古密卷](../USTC/OpticalAFinal.pdf)
 
