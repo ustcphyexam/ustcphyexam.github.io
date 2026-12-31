@@ -8,6 +8,13 @@ toc_label: "时间"
 
 ### 2026
 
+#### 12.31 更新
+
+- [2026秋量子力学 B 期中考试（张鹏飞，回忆版）](../USTC/26FaQMBMidZPF.pdf)
+- [2026秋等离子体物理导论期末考试（马锦秀，回忆版）](../USTC/26FaIPPFinal.pdf)
+- 修复[应用物理学](/AppPhy/)页面“受控热核聚变导论”表格显示问题
+- 修复部分历史试卷链接
+
 #### 12.3 更新
 
 - [2026秋理论力学 A 第二次期中考试（杨睿智）](../USTC/26FaTMAMid2YRZ.pdf)
@@ -32,7 +39,7 @@ toc_label: "时间"
 
 更新内容：
 
-- [2026秋理论力学 A 期中考试（杨睿智）](../USTC/26FaTMAMidYRZ.pdf)
+- [2026秋理论力学 A 期中考试（杨睿智）](../USTC/26FaTMAMid1YRZ.pdf)
 
 
 #### 10.9 更新
@@ -82,7 +89,7 @@ toc_label: "时间"
 
 #### 6.25 更新
 
-- [2026春固体物理期末考试](../USTC/26SpSSPFinalZJ.pdf)
+- [2026春固体物理期末考试](../USTC/26SpSSPAFinalZJ.pdf)
 - [2025秋原子物理 A 期末考试](../USTC/25FaAtomAFinal.pdf)、[2026春原子物理 A 期末考试选择题部分](../USTC/25SpAtomAFinal.pdf)
 
 
